@@ -16,8 +16,8 @@ app.use(cors({
     origin:"http://localhost:5173",
     credentials:true
 }))
-app.use(express.json())
-app.use(cookieParser())
+app.use(express.json()) // body se data lena hai to ye lagana padega
+app.use(cookieParser())  // cookie ke liye
 app.use("/api/auth",authRouter)
 app.use("/api/user",userRouter)
 app.use("/api/message",messageRouter)
